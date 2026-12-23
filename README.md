@@ -1,4 +1,4 @@
-# World Bank Loan Analysis Dashboard
+# World Bank Loan Portfolio & Disbursement Analytics
 
 **Project by:** Ajay\
 **Project started:** December 2026\
